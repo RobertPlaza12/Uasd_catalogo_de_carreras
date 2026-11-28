@@ -142,7 +142,6 @@ INSERT INTO carreras (id,nombre,pensum,enlace,escuela_id) VALUES
 (332, 'Licenciatura en Física', 'assets/pensums/fisica.pdf', 'https://uasd.edu.do/facultad-ciencias/escuelas/escuela-de-fisica/', 33),
 
 (341, 'Licenciatura en Informática', 'assets/pensums/informatica.pdf', 'https://uasd.edu.do/facultad-ciencias/escuelas/escuela-de-informatica/', 34),
-(342, 'Ingeniería en Sistemas y Computación', 'assets/pensums/sistemas.pdf', 'https://uasd.edu.do/facultad-ciencias/escuelas/escuela-de-informatica/', 34),
 
 (351, 'Matemática (Orientada a la Educación Secundaria)', 'assets/pensums/matematica-educacion.pdf', 'https://uasd.edu.do/facultad-ciencias/escuelas/escuela-de-matematica/', 35),
 (352, 'Licenciatura en Matemática', 'assets/pensums/matematica.pdf', 'https://uasd.edu.do/facultad-ciencias/escuelas/escuela-de-matematica/', 35),
