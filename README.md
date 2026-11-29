@@ -28,7 +28,9 @@ Spring Boot Starter Test
 7.	En ese archivo cambiamos las propiedades por las que por defecto que pone mysql por defecto que sería (Aunque estas ay deberían estar bien):
  
 spring.datasource.url=jdbc:mysql://localhost:3306/catalogo_carreras
+
 spring.datasource.username=root
+
 spring.datasource.password=
 
 9.	Seguimos con la instalación del server para ver la página, en este caso uso la extensión live server para Visual Studio code.
