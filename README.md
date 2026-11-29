@@ -5,12 +5,12 @@
 - XAMPP con MySQL
 
 #DEPENDENCIAS:
-Spring Boot Starter Web	
-Spring Boot Starter Data JPA	
-Hibernate	
-MySQL Connector/J	
-Spring Boot Starter Validation	
-Spring Boot Starter Test
+Spring Boot Starter Web,	
+Spring Boot Starter Data JPA,	
+Hibernate,	
+MySQL Connector/J,	
+Spring Boot Starter Validation,	
+Spring Boot Starter Test,
 
 #COMO CORRER EL BACKEND:
 
